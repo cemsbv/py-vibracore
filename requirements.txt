@@ -102,7 +102,7 @@ diff-cover==9.2.2
     # via sqlfluff
 docopt==0.6.2
     # via coveralls
-docutils==0.21.2
+docutils==0.23.1
     # via
     #   sphinx
     #   sphinx-rtd-theme
